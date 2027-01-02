@@ -6,6 +6,8 @@
   "history": "in-force",
   "in_force_trailer": "In-force",
   "corpus": "bz/national/caselaw",
-  "coverage": "1,360 judgments of the courts of Belize and of the Caribbean Court of Justice in appeals from Belize, one file and one commit each, dated the day of delivery",
-  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+  "coverage": "1,360 decisions, 24 February 1928 to 26 November 2026, one file and one commit each, dated the day decided",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE.",
+  "record_to": "2026-11-26",
+  "history_from": "1928-02-24"
 }
